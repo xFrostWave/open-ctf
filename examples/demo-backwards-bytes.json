@@ -1,0 +1,18 @@
+{
+  "slug": "demo-backwards-bytes",
+  "title": "Backwards Bytes",
+  "description": "dump.bin came from a corrupted disk. The bytes are intact, but their order is not.\n\nWrap the result as {{flagPrefix}}{result}.",
+  "category": "Forensics",
+  "difficulty": "medium",
+  "points": 100,
+  "files": [
+    "dump.bin"
+  ],
+  "hints": [
+    {
+      "content": "Print the file, then read it from the last byte to the first.",
+      "cost": 25
+    }
+  ],
+  "flagBody": "read_the_bytes_backwards"
+}

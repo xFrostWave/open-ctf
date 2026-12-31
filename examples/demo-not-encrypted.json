@@ -1,0 +1,15 @@
+{
+  "slug": "demo-not-encrypted",
+  "title": "Not Encrypted",
+  "description": "A colleague insists that this token is encrypted. Prove them wrong.\n\nZW5jb2RpbmdfaXNfbm90X2VuY3J5cHRpb24=\n\nWrap the result as {{flagPrefix}}{result}.",
+  "category": "Misc",
+  "difficulty": "easy",
+  "points": 50,
+  "hints": [
+    {
+      "content": "The trailing = is padding. Which encodings use it?",
+      "cost": 0
+    }
+  ],
+  "flagBody": "encoding_is_not_encryption"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "demo-rotated-message",
+  "title": "Rotated Message",
+  "description": "We intercepted this message. Every letter was shifted by the same amount, half an alphabet.\n\npnrfne_jbhyq_or_cebhq\n\nWrap the result as {{flagPrefix}}{result}.",
+  "category": "Crypto",
+  "difficulty": "easy",
+  "points": 50,
+  "hints": [
+    {
+      "content": "There are 26 letters. Half of that is the shift.",
+      "cost": 0
+    },
+    {
+      "content": "The cipher is ROT13. Applying it twice gives the original text back.",
+      "cost": 25
+    }
+  ],
+  "flagBody": "caesar_would_be_proud"
+}
